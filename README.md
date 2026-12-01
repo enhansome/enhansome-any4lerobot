@@ -8,8 +8,8 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Tavish9/any4lerobot)
 [![Python versions](https://img.shields.io/pypi/pyversions/lerobot)](https://www.python.org/downloads/)
-[![LeRobot Dataset](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/tavish9/any4lerobot/commits?per_page=1\&query=$\[0\].commit.committer.date\&label=LeRobot\&color=blue)](https://github.com/huggingface/lerobot) ⭐ 29,167 | 🐛 1,079 | 🌐 Python | 📅 2026-11-30
-[![LeRobot Dataset](https://img.shields.io/badge/LeRobot%20Dataset-v3.0-ff69b4.svg)](https://github.com/huggingface/lerobot/pull/1412) ⭐ 29,167 | 🐛 1,079 | 🌐 Python | 📅 2026-11-30
+[![LeRobot Dataset](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/tavish9/any4lerobot/commits?per_page=1\&query=$\[0\].commit.committer.date\&label=LeRobot\&color=blue)](https://github.com/huggingface/lerobot) ⭐ 29,193 | 🐛 1,068 | 🌐 Python | 📅 2026-12-01
+[![LeRobot Dataset](https://img.shields.io/badge/LeRobot%20Dataset-v3.0-ff69b4.svg)](https://github.com/huggingface/lerobot/pull/1412) ⭐ 29,193 | 🐛 1,068 | 🌐 Python | 📅 2026-12-01
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 </div>
@@ -18,7 +18,7 @@
 >
 > **Star and Contribute**, let's make community of robotics better and better! 🔥
 
-A curated collection of utilities for [LeRobot Projects](https://github.com/huggingface/lerobot) ⭐ 29,167 | 🐛 1,079 | 🌐 Python | 📅 2026-11-30, including data conversion scripts, preprocessing tools, training workflow helpers and etc..
+A curated collection of utilities for [LeRobot Projects](https://github.com/huggingface/lerobot) ⭐ 29,193 | 🐛 1,068 | 🌐 Python | 📅 2026-12-01, including data conversion scripts, preprocessing tools, training workflow helpers and etc..
 
 ## 📣 What's New <a><img width="35" height="20" src="https://user-images.githubusercontent.com/12782558/212848161-5e783dd6-11e8-4fe0-bbba-39ffb77730be.png"></a>
 
@@ -78,9 +78,9 @@ A curated collection of utilities for [LeRobot Projects](https://github.com/hugg
 
 ### Model
 
-* [SmolVLA](https://huggingface.co/blog/smolvla): Efficient Vision-Language-Action Model trained on Lerobot Community Data [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/huggingface/lerobot">](https://github.com/huggingface/lerobot) ⭐ 29,167 | 🐛 1,079 | 🌐 Python | 📅 2026-11-30
-* [openpi](https://www.physicalintelligence.company/blog/pi0): the official implementation of $π\_0$: A Vision-Language-Action Flow Model for General Robot Control [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Physical-Intelligence/openpi">](https://github.com/Physical-Intelligence/openpi) ⭐ 14,803 | 🐛 385 | 🌐 Python | 📅 2026-08-24
-* [Isaac-GR00T](https://developer.nvidia.com/isaac/gr00t): NVIDIA Isaac GR00T N1 is the world's first open foundation model for generalized humanoid robot reasoning and skills [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/NVIDIA/Isaac-GR00T">](https://github.com/NVIDIA/Isaac-GR00T) ⭐ 8,428 | 🐛 341 | 🌐 Python | 📅 2026-11-17
+* [SmolVLA](https://huggingface.co/blog/smolvla): Efficient Vision-Language-Action Model trained on Lerobot Community Data [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/huggingface/lerobot">](https://github.com/huggingface/lerobot) ⭐ 29,193 | 🐛 1,068 | 🌐 Python | 📅 2026-12-01
+* [openpi](https://www.physicalintelligence.company/blog/pi0): the official implementation of $π\_0$: A Vision-Language-Action Flow Model for General Robot Control [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Physical-Intelligence/openpi">](https://github.com/Physical-Intelligence/openpi) ⭐ 14,815 | 🐛 386 | 🌐 Python | 📅 2026-08-24
+* [Isaac-GR00T](https://developer.nvidia.com/isaac/gr00t): NVIDIA Isaac GR00T N1 is the world's first open foundation model for generalized humanoid robot reasoning and skills [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/NVIDIA/Isaac-GR00T">](https://github.com/NVIDIA/Isaac-GR00T) ⭐ 8,433 | 🐛 343 | 🌐 Python | 📅 2026-11-17
 * [SpatialVLA](https://spatialvla.github.io/): a spatial-enhanced vision-language-action model that is trained on 1.1 Million real robot episodes [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SpatialVLA/SpatialVLA">](https://github.com/SpatialVLA/SpatialVLA) ⭐ 736 | 🐛 37 | 🌐 Python | 📅 2025-06-23
 * [EO1](https://eo-robotics.ai/eo-1): An Open Unified Embodied Foundation Model for General Robot Control Trained on Interleaved Vision-Text-Action Data [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/EO-Robotics/EO1">](https://github.com/EO-Robotics/EO1) ⚠️ Archived
 * [OneTwoVLA](https://one-two-vla.github.io/): A Unified Vision-Language-Action Model with Adaptive Reasoning [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Fanqi-Lin/OneTwoVLA">](https://github.com/Fanqi-Lin/OneTwoVLA) ⭐ 242 | 🐛 14 | 🌐 Python | 📅 2025-05-30
@@ -100,7 +100,7 @@ A curated collection of utilities for [LeRobot Projects](https://github.com/hugg
 ### Embodiment Extensions
 
 * [unitree\_IL\_lerobot](https://github.com/unitreerobotics/unitree_IL_lerobot) ⭐ 791 | 🐛 33 | 🌐 Python | 📅 2026-05-25: a training framework enabling the training and testing of data collected using Unitree's G1 robot [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_IL_lerobot">](https://github.com/unitreerobotics/unitree_IL_lerobot) ⭐ 791 | 🐛 33 | 🌐 Python | 📅 2026-05-25
-* [U-Arm](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm) ⭐ 348 | 🐛 5 | 🌐 Python | 📅 2026-09-02: Lerobot-Everything-Cross-Embodiment-Teleoperation [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MINT-SJTU/LeRobot-Anything-U-Arm">](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm) ⭐ 348 | 🐛 5 | 🌐 Python | 📅 2026-09-02
+* [U-Arm](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm) ⭐ 349 | 🐛 5 | 🌐 Python | 📅 2026-09-02: Lerobot-Everything-Cross-Embodiment-Teleoperation [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MINT-SJTU/LeRobot-Anything-U-Arm">](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm) ⭐ 349 | 🐛 5 | 🌐 Python | 📅 2026-09-02
 * [LeFranX](https://github.com/wengmister/LeFranX) ⭐ 146 | 🐛 0 | 🌐 Python | 📅 2025-09-22: Franka and XHand Extension for LeRobot [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/wengmister/LeFranX">](https://github.com/wengmister/LeFranX) ⭐ 146 | 🐛 0 | 🌐 Python | 📅 2025-09-22
 * [Dora-LeRobot](https://github.com/dora-rs/dora-lerobot) ⭐ 137 | 🐛 6 | 🌐 Python | 📅 2025-01-08: Lerobot boosted with dora [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/dora-rs/dora-lerobot">](https://github.com/dora-rs/dora-lerobot) ⭐ 137 | 🐛 6 | 🌐 Python | 📅 2025-01-08
 * [Fourier-Lerobot](https://github.com/FFTAI/fourier-lerobot) ⭐ 83 | 🐛 7 | 🌐 Python | 📅 2026-02-12: A training pipeline with Fourier dataset [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/FFTAI/fourier-lerobot">](https://github.com/FFTAI/fourier-lerobot) ⭐ 83 | 🐛 7 | 🌐 Python | 📅 2026-02-12
@@ -112,9 +112,9 @@ A curated collection of utilities for [LeRobot Projects](https://github.com/hugg
 
 ### Hardware
 
-* [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) ⭐ 5,889 | 🐛 43 | 🌐 Python | 📅 2026-11-16: Fully Autonomous Household Dual-Arm Mobile Robot for $998 [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Vector-Wangel/XLeRobot">](https://github.com/Vector-Wangel/XLeRobot) ⭐ 5,889 | 🐛 43 | 🌐 Python | 📅 2026-11-16
+* [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) ⭐ 5,892 | 🐛 43 | 🌐 Python | 📅 2026-11-16: Fully Autonomous Household Dual-Arm Mobile Robot for $998 [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Vector-Wangel/XLeRobot">](https://github.com/Vector-Wangel/XLeRobot) ⭐ 5,892 | 🐛 43 | 🌐 Python | 📅 2026-11-16
 * [LeKiwi](https://github.com/SIGRobotics-UIUC/LeKiwi) ⭐ 1,531 | 🐛 14 | 📅 2026-08-05: Low-Cost Mobile Manipulator [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SIGRobotics-UIUC/LeKiwi">](https://github.com/SIGRobotics-UIUC/LeKiwi) ⭐ 1,531 | 🐛 14 | 📅 2026-08-05
-* [lerobotdepot](https://github.com/maximilienroberti/lerobotdepot) ⭐ 263 | 🐛 25 | 📅 2026-11-27: a repo for hardware, components, and 3D-printable projects compatible with the LeRobot library [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/maximilienroberti/lerobotdepot">](https://github.com/maximilienroberti/lerobotdepot) ⭐ 263 | 🐛 25 | 📅 2026-11-27
+* [lerobotdepot](https://github.com/maximilienroberti/lerobotdepot) ⭐ 263 | 🐛 24 | 📅 2026-12-01: a repo for hardware, components, and 3D-printable projects compatible with the LeRobot library [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/maximilienroberti/lerobotdepot">](https://github.com/maximilienroberti/lerobotdepot) ⭐ 263 | 🐛 24 | 📅 2026-12-01
 * [LeRobot-Kinematics](https://github.com/box2ai-robotics/lerobot-kinematics) ⭐ 130 | 🐛 0 | 🌐 C++ | 📅 2025-08-16: Simple and Accurate Forward and Inverse Kinematics Examples for the Lerobot SO100 ARM [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/box2ai-robotics/lerobot-kinematics">](https://github.com/box2ai-robotics/lerobot-kinematics) ⭐ 130 | 🐛 0 | 🌐 C++ | 📅 2025-08-16
 * [PingTi-Arm](https://github.com/nomorewzx/PingTi-Arm) ⭐ 55 | 🐛 6 | 🌐 Python | 📅 2026-11-29: A human-scale robotic arm compatible with Lerobot, based on SO100 [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/nomorewzx/PingTi-Arm">](https://github.com/nomorewzx/PingTi-Arm) ⭐ 55 | 🐛 6 | 🌐 Python | 📅 2026-11-29
 * [LeDog](https://github.com/wuxiaoqiang12/LeDog) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2025-12-28: A mobile manipulator with a Weilan AlphaDog and a LeRobot-compatible SO-101 arm, with support for ROS 1/2 (Official: [ledog\_ros2](https://gitcode.com/openeuler/ledog_ros2)) [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/wuxiaoqiang12/LeDog">](https://github.com/wuxiaoqiang12/LeDog) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2025-12-28
@@ -136,8 +136,8 @@ A curated collection of utilities for [LeRobot Projects](https://github.com/hugg
 * [LeRobot.js](https://github.com/TimPietrusky/lerobot.js) ⭐ 39 | 🐛 3 | 🌐 TypeScript | 📅 2025-11-14: interact with your robot in JS, inspired by LeRobot [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/TimPietrusky/lerobot.js">](https://github.com/TimPietrusky/lerobot.js) ⭐ 39 | 🐛 3 | 🌐 TypeScript | 📅 2025-11-14
 * [lerobot-ros](https://github.com/astroyat/lerobot-ros) ⭐ 36 | 🐛 1 | 🌐 Python | 📅 2026-11-09: Running LeRobot and ROS 2 on custom LIDAR [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/astroyat/lerobot-ros">](https://github.com/astroyat/lerobot-ros) ⭐ 36 | 🐛 1 | 🌐 Python | 📅 2026-11-09
 * [LeLab](https://github.com/nicolas-rabault/leLab) ⭐ 22 | 🐛 2 | 🌐 Python | 📅 2026-04-29: A web UI interface on top of lerobot [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/nicolas-rabault/leLab">](https://github.com/nicolas-rabault/leLab) ⭐ 22 | 🐛 2 | 🌐 Python | 📅 2026-04-29
+* [lerobot-jetson](https://github.com/ravediamond/lerobot-jetson) ⭐ 12 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-06: Docker image with CUDA PyTorch, torchcodec and torchvision built from source for LeRobot on NVIDIA Jetson Orin (JetPack 6) [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ravediamond/lerobot-jetson">](https://github.com/ravediamond/lerobot-jetson) ⭐ 12 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-06
 * [LERO](https://github.com/masato-ka/lero) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2025-08-09: LeRobot dataset operations toolkit [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/masato-ka/lero">](https://github.com/masato-ka/lero) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2025-08-09
-* [lerobot-jetson](https://github.com/ravediamond/lerobot-jetson) ⭐ 11 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-06: Docker image with CUDA PyTorch, torchcodec and torchvision built from source for LeRobot on NVIDIA Jetson Orin (JetPack 6) [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ravediamond/lerobot-jetson">](https://github.com/ravediamond/lerobot-jetson) ⭐ 11 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-06
 * [Robot Reel](https://github.com/noteflowai/robot-reel) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-11-19: Replay a LeRobotDataset episode (v3.0/v2.x, Hub or local) offline with every camera on one clock and commanded vs. measured joints, pinned to source hashes [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/noteflowai/robot-reel">](https://github.com/noteflowai/robot-reel) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-11-19
 * [so101-calibrator](https://github.com/fport/so101-calibrator) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-10: Step-by-step SO-101 calibration in the terminal, with a check at every step and versioned history; writes LeRobot calibration files [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/fport/so101-calibrator">](https://github.com/fport/so101-calibrator) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-10
 * [paper-vs-hardware](https://shissorobotics.com/papers/): robot-learning papers re-tested with LeRobot on an SO-101 + Jetson Orin NX, each with the bar set before the run, the verdict and code to reproduce it [<img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ravediamond/paper-vs-hardware">](https://github.com/ravediamond/paper-vs-hardware) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-28
@@ -193,4 +193,4 @@ If you find this repository helpful in your research or projects, please conside
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

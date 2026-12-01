@@ -17,11 +17,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T08:27:11Z",
-                "open_issues": 1079,
+                "last_commit": "2026-12-01T16:06:59Z",
+                "open_issues": 1068,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29167,
+                "stars": 29193,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -39,10 +39,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-24T16:27:13Z",
-                "open_issues": 385,
+                "open_issues": 386,
                 "owner": "Physical-Intelligence",
                 "repo": "openpi",
-                "stars": 14803,
+                "stars": 14815,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -60,10 +60,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T22:53:19Z",
-                "open_issues": 341,
+                "open_issues": 343,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8428,
+                "stars": 8433,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -215,7 +215,7 @@
                 "open_issues": 5,
                 "owner": "MINT-SJTU",
                 "repo": "LeRobot-Anything-U-Arm",
-                "stars": 348,
+                "stars": 349,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -415,7 +415,7 @@
                 "open_issues": 43,
                 "owner": "Vector-Wangel",
                 "repo": "XLeRobot",
-                "stars": 5889,
+                "stars": 5892,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -453,8 +453,8 @@
                 "id": 950867682,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-27T09:05:29Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-01T08:49:41Z",
+                "open_issues": 24,
                 "owner": "maximilienroberti",
                 "repo": "lerobotdepot",
                 "stars": 263,
@@ -900,6 +900,27 @@
             },
             {
               "node_type": "item",
+              "title": "lerobot-jetson",
+              "description": "Docker image with CUDA PyTorch, torchcodec and torchvision built from source for LeRobot on NVIDIA Jetson Orin (JetPack 6)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Docker image for running LeRobot on NVIDIA Jetson (Orin, JetPack 6.2)",
+                "homepage": "https://shissorobotics.com",
+                "id": 1330971829,
+                "language": "Dockerfile",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-06T19:25:30Z",
+                "open_issues": 2,
+                "owner": "ravediamond",
+                "repo": "lerobot-jetson",
+                "stars": 12,
+                "topics": []
+              },
+              "first_seen": "2026-10-31T06:30:23.916Z"
+            },
+            {
+              "node_type": "item",
               "title": "LERO",
               "description": "LeRobot dataset operations toolkit",
               "children": [],
@@ -918,27 +939,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
-            },
-            {
-              "node_type": "item",
-              "title": "lerobot-jetson",
-              "description": "Docker image with CUDA PyTorch, torchcodec and torchvision built from source for LeRobot on NVIDIA Jetson Orin (JetPack 6)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Docker image for running LeRobot on NVIDIA Jetson (Orin, JetPack 6.2)",
-                "homepage": "https://shissorobotics.com",
-                "id": 1330971829,
-                "language": "Dockerfile",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-06T19:25:30Z",
-                "open_issues": 2,
-                "owner": "ravediamond",
-                "repo": "lerobot-jetson",
-                "stars": 11,
-                "topics": []
-              },
-              "first_seen": "2026-10-31T06:30:23.916Z"
             },
             {
               "node_type": "item",
@@ -1038,7 +1038,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T09:18:00.014Z",
+    "last_updated": "2026-12-01T16:53:31.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎁 A collection of utilities for LeRobot.",
@@ -1050,7 +1050,7 @@
       "open_issues": 4,
       "owner": "Tavish9",
       "repo": "any4lerobot",
-      "stars": 1173,
+      "stars": 1174,
       "topics": [
         "agibot",
         "awesome",
