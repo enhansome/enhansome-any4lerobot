@@ -17,11 +17,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T16:06:59Z",
-                "open_issues": 1068,
+                "last_commit": "2026-12-02T18:19:26Z",
+                "open_issues": 1043,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29193,
+                "stars": 29212,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -39,10 +39,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-24T16:27:13Z",
-                "open_issues": 386,
+                "open_issues": 387,
                 "owner": "Physical-Intelligence",
                 "repo": "openpi",
-                "stars": 14815,
+                "stars": 14828,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -60,10 +60,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T22:53:19Z",
-                "open_issues": 343,
+                "open_issues": 344,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8433,
+                "stars": 8436,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -411,11 +411,11 @@
                 "id": 972979883,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T18:21:28Z",
+                "last_commit": "2026-12-01T21:20:12Z",
                 "open_issues": 43,
                 "owner": "Vector-Wangel",
                 "repo": "XLeRobot",
-                "stars": 5892,
+                "stars": 5895,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -436,7 +436,7 @@
                 "open_issues": 14,
                 "owner": "SIGRobotics-UIUC",
                 "repo": "LeKiwi",
-                "stars": 1531,
+                "stars": 1532,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -453,11 +453,11 @@
                 "id": 950867682,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-12-01T08:49:41Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-01T23:51:53Z",
+                "open_issues": 23,
                 "owner": "maximilienroberti",
                 "repo": "lerobotdepot",
-                "stars": 263,
+                "stars": 264,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:24:30.524Z"
@@ -617,7 +617,7 @@
                 "open_issues": 14,
                 "owner": "learnsyslab",
                 "repo": "crisp_controllers",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "cartesian-impedence-control",
                   "cpp",
@@ -642,7 +642,7 @@
                 "language": "MDX",
                 "license": null,
                 "last_commit": "2026-10-27T10:44:34Z",
-                "open_issues": 29,
+                "open_issues": 28,
                 "owner": "huggingface",
                 "repo": "robotics-course",
                 "stars": 181,
@@ -1038,7 +1038,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:53:31.477Z",
+    "last_updated": "2026-12-02T22:16:01.234Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎁 A collection of utilities for LeRobot.",
